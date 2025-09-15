@@ -1,0 +1,14 @@
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\bin\Debug\net8.0\Week3RemainderOperator.exe
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\bin\Debug\net8.0\Week3RemainderOperator.deps.json
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\bin\Debug\net8.0\Week3RemainderOperator.runtimeconfig.json
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\bin\Debug\net8.0\Week3RemainderOperator.dll
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\bin\Debug\net8.0\Week3RemainderOperator.pdb
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\Week3RemainderOperator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\Week3RemainderOperator.AssemblyInfoInputs.cache
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\Week3RemainderOperator.AssemblyInfo.cs
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\Week3RemainderOperator.csproj.CoreCompileInputs.cache
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\Week3RemainderOperator.dll
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\refint\Week3RemainderOperator.dll
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\Week3RemainderOperator.pdb
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\Week3RemainderOperator.genruntimeconfig.cache
+D:\Microsoft\projects\Week3Switch\Week3RemainderOperator\obj\Debug\net8.0\ref\Week3RemainderOperator.dll

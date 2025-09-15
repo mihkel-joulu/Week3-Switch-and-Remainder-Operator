@@ -1,0 +1,14 @@
+D:\Microsoft\projects\Week3Switch\Week3Switch\bin\Debug\net8.0\Week3Switch.exe
+D:\Microsoft\projects\Week3Switch\Week3Switch\bin\Debug\net8.0\Week3Switch.deps.json
+D:\Microsoft\projects\Week3Switch\Week3Switch\bin\Debug\net8.0\Week3Switch.runtimeconfig.json
+D:\Microsoft\projects\Week3Switch\Week3Switch\bin\Debug\net8.0\Week3Switch.dll
+D:\Microsoft\projects\Week3Switch\Week3Switch\bin\Debug\net8.0\Week3Switch.pdb
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\Week3Switch.GeneratedMSBuildEditorConfig.editorconfig
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\Week3Switch.AssemblyInfoInputs.cache
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\Week3Switch.AssemblyInfo.cs
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\Week3Switch.csproj.CoreCompileInputs.cache
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\Week3Switch.dll
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\refint\Week3Switch.dll
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\Week3Switch.pdb
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\Week3Switch.genruntimeconfig.cache
+D:\Microsoft\projects\Week3Switch\Week3Switch\obj\Debug\net8.0\ref\Week3Switch.dll
